@@ -1,0 +1,1550 @@
+[
+    {
+        "markerId": "202208091900",
+        "markerName": "中国建设银行（钟楼）",
+        "markerEnName": null,
+        "markerType": "nsc",
+        "pictureUrl": "https://www.1314zhilv.com/group1/M01/22/B6/cxw862RjICyALuqyAAHnY09N2UY088.gif",
+        "modelUrl": null,
+        "subModel": null,
+        "copyright": "图片由用户“蓝色天空”上传",
+        "picShowType": 2,
+        "intro": null,
+        "description": null,
+        "baiduCoor": [
+            39.964848,
+            116.455449
+        ],
+        "gaodeCoor": [
+            39.959140868980654,
+            116.44884977777643
+        ],
+        "audioScopeType": null,
+        "isMustVisit": 0,
+        "isAudition": 2,
+        "audioCoorBaidu": [
+            39.964848,
+            116.455449
+        ],
+        "audioCoorGaode": [
+            39.959140868980654,
+            116.44884977777643
+        ],
+        "audioScopeBaidu": null,
+        "audioScopeGaode": null,
+        "audioRadiu": 35,
+        "audioAreaBaidu": [
+            [
+                39.96508760098555,
+                116.45538113766649
+            ],
+            [
+                39.964991344700245,
+                116.45563929934531
+            ],
+            [
+                39.964813167811656,
+                116.45572978900593
+            ],
+            [
+                39.96473943930705,
+                116.45562333058169
+            ],
+            [
+                39.96481514284747,
+                116.45538646058776
+            ]
+        ],
+        "audioAreaGaode": [
+            [
+                39.95937970778564,
+                116.44878191144274
+            ],
+            [
+                39.959286054595495,
+                116.44903928677114
+            ],
+            [
+                39.9591088264338,
+                116.44912964834789
+            ],
+            [
+                39.95903407722864,
+                116.44902362172735
+            ],
+            [
+                39.95910739564903,
+                116.44878748614236
+            ]
+        ],
+        "audioRely": 1,
+        "viewType": "scenic",
+        "viewIcon": "https://www.1314zhilv.com/imgs/icon/mapview/travelwalkman/sst_market20220522.png",
+        "audio": {
+            "audioId": "J292067",
+            "audioName": "中国建设银行（钟楼）",
+            "audioUrl": "https://www.1314zhilv.com/group1/M00/25/06/cxw862VewVGAG3CuAAmWQlT5hOg802.mp3",
+            "isMustListen": null,
+            "audioImg": "https://www.1314zhilv.com/group1/M01/22/B6/cxw862RjICyALuqyAAHnY09N2UY088.gif",
+            "copyright": "图片由用户“蓝色天空”上传",
+            "picShowType": 2,
+            "category": 0,
+            "belongScenicId": "0b3c669951284d6090e30f4bb2d9a45b",
+            "belongParentId": null,
+            "belongType": "0",
+            "duration": 65,
+            "markerType": null,
+            "type": null,
+            "baiduCoor": null,
+            "gaodeCoor": null,
+            "description": null,
+            "position": null,
+            "relationGuideScenic": null,
+            "isAudition": null,
+            "audioIntro": [
+                "讲解词22"
+            ]
+        },
+        "insideImg": "https://www.1314zhilv.com/group1/M01/20/D4/cxw862Oj5biAe-O_AABP0gGYdU445.jpeg",
+        "scenic": null,
+        "isRelatedInside": 1,
+        "guideMarkerTypeStyle": null
+    },
+    {
+        "markerId": "202208091825",
+        "markerName": "桔子酒店(音乐)",
+        "markerEnName": null,
+        "markerType": "sc",
+        "pictureUrl": "https://www.1314zhilv.com/group1/M00/03/B1/cxw861wgOQiAKGF_AAJg2Y4OLls204.png",
+        "modelUrl": null,
+        "subModel": null,
+        "copyright": "图片由用户“蓝色天空”上传",
+        "picShowType": 3,
+        "intro": null,
+        "description": null,
+        "baiduCoor": [
+            39.96486,
+            116.454874
+        ],
+        "gaodeCoor": [
+            39.95914697990723,
+            116.44827678482068
+        ],
+        "audioScopeType": null,
+        "isMustVisit": 0,
+        "isAudition": 2,
+        "audioCoorBaidu": [
+            39.96486,
+            116.454874
+        ],
+        "audioCoorGaode": [
+            39.95914697990723,
+            116.44827678482068
+        ],
+        "audioScopeBaidu": null,
+        "audioScopeGaode": null,
+        "audioRadiu": 10,
+        "audioAreaBaidu": null,
+        "audioAreaGaode": null,
+        "audioRely": 0,
+        "viewType": "scenic",
+        "viewIcon": "https://www.1314zhilv.com/imgs/icon/mapview/travelwalkman/sst_market20220522.png",
+        "audio": {
+            "audioId": "J284003",
+            "audioName": "桔子酒店(音乐)",
+            "audioUrl": "https://www.1314zhilv.com/group1/M00/20/7E/cxw862MW6c6AGkonADyUvnfH9yA117.mp3",
+            "isMustListen": null,
+            "audioImg": "https://www.1314zhilv.com/group1/M00/03/B1/cxw861wgOQiAKGF_AAJg2Y4OLls204.png",
+            "copyright": "图片由用户“蓝色天空”上传",
+            "picShowType": 3,
+            "category": 0,
+            "belongScenicId": "0b3c669951284d6090e30f4bb2d9a45b",
+            "belongParentId": null,
+            "belongType": "0",
+            "duration": 248,
+            "markerType": null,
+            "type": null,
+            "baiduCoor": null,
+            "gaodeCoor": null,
+            "description": null,
+            "position": null,
+            "relationGuideScenic": null,
+            "isAudition": null,
+            "audioIntro": [
+                "这是桔子酒店的讲解词"
+            ]
+        },
+        "insideImg": null,
+        "scenic": null,
+        "isRelatedInside": null,
+        "guideMarkerTypeStyle": null
+    },
+    {
+        "markerId": "2311073325",
+        "markerName": "国门大厦（太和门）",
+        "markerEnName": null,
+        "markerType": "sc",
+        "pictureUrl": "https://imagegg.oss-cn-beijing.aliyuncs.com/markerPictures/0b3c669951284d6090e30f4bb2d9a45b_2311073325.png?v=1699357935782",
+        "modelUrl": null,
+        "subModel": null,
+        "copyright": "图片由用户“蓝色天空”上传",
+        "picShowType": 1,
+        "intro": null,
+        "description": "",
+        "baiduCoor": [
+            39.96490486425541,
+            116.45574401840314
+        ],
+        "gaodeCoor": [
+            39.95920063084415,
+            116.44914373913733
+        ],
+        "audioScopeType": null,
+        "isMustVisit": 0,
+        "isAudition": 2,
+        "audioCoorBaidu": [
+            39.96490486425541,
+            116.45574401840314
+        ],
+        "audioCoorGaode": [
+            39.95920063084415,
+            116.44914373913733
+        ],
+        "audioScopeBaidu": null,
+        "audioScopeGaode": null,
+        "audioRadiu": 10,
+        "audioAreaBaidu": null,
+        "audioAreaGaode": null,
+        "audioRely": 0,
+        "viewType": "scenic",
+        "viewIcon": "https://www.1314zhilv.com/imgs/icon/mapview/travelwalkman/sst_market20220522.png",
+        "audio": {
+            "audioId": "J311658",
+            "audioName": "国门大厦（太和门）",
+            "audioUrl": "https://www.1314zhilv.com/group1/M01/25/3C/cxw862V23ViAbMeWABFbwIe3P-s704.mp3",
+            "isMustListen": null,
+            "audioImg": "https://imagegg.oss-cn-beijing.aliyuncs.com/markerPictures/0b3c669951284d6090e30f4bb2d9a45b_2311073325.png?v=1699357935782",
+            "copyright": "图片由用户“蓝色天空”上传",
+            "picShowType": 1,
+            "category": 0,
+            "belongScenicId": "0b3c669951284d6090e30f4bb2d9a45b",
+            "belongParentId": null,
+            "belongType": "0",
+            "duration": 56,
+            "markerType": null,
+            "type": null,
+            "baiduCoor": null,
+            "gaodeCoor": null,
+            "description": "",
+            "position": null,
+            "relationGuideScenic": null,
+            "isAudition": null,
+            "audioIntro": [
+                "这是国门大厦太和门的讲解词"
+            ]
+        },
+        "insideImg": null,
+        "scenic": null,
+        "isRelatedInside": null,
+        "guideMarkerTypeStyle": null
+    },
+    {
+        "markerId": "2312063274",
+        "markerName": "标注类景点zlx",
+        "markerEnName": null,
+        "markerType": "tag",
+        "pictureUrl": "https://www.1314zhilv.com/group1/M00/25/2A/cxw862Vv3uiAEINvAAa75OCeD7s557.png",
+        "modelUrl": null,
+        "subModel": null,
+        "copyright": "33",
+        "picShowType": 1,
+        "intro": "2",
+        "description": "1",
+        "baiduCoor": [
+            39.96430094256692,
+            116.4570412631445
+        ],
+        "gaodeCoor": [
+            39.958608894764524,
+            116.45043747199666
+        ],
+        "audioScopeType": null,
+        "isMustVisit": 1,
+        "isAudition": 2,
+        "audioCoorBaidu": [
+            39.96430094256692,
+            116.4570412631445
+        ],
+        "audioCoorGaode": [
+            39.958608894764524,
+            116.45043747199666
+        ],
+        "audioScopeBaidu": null,
+        "audioScopeGaode": null,
+        "audioRadiu": 35,
+        "audioAreaBaidu": null,
+        "audioAreaGaode": null,
+        "audioRely": 0,
+        "viewType": "scenic",
+        "viewIcon": "https://www.1314zhilv.com/imgs/icon/mapview/travelwalkman/sst_market20220522.png",
+        "audio": null,
+        "insideImg": null,
+        "scenic": null,
+        "isRelatedInside": null,
+        "guideMarkerTypeStyle": {
+            "markerTypeId": 27,
+            "typeName": "颜色名称12211",
+            "sizePx": 20,
+            "sizePt": 10,
+            "sizeDp": 10,
+            "color": "#004181"
+        }
+    },
+    {
+        "markerId": "2312083273",
+        "markerName": "标注类景点111",
+        "markerEnName": null,
+        "markerType": "tag",
+        "pictureUrl": "https://www.1314zhilv.com/group1/M01/25/33/cxw862Vy1VKAIR09AAaOk6oKAog059.png",
+        "modelUrl": null,
+        "subModel": null,
+        "copyright": "图片来源111",
+        "picShowType": 1,
+        "intro": "景点简介111",
+        "description": "景点描述1111",
+        "baiduCoor": [
+            39.96469495838347,
+            116.45659211038952
+        ],
+        "gaodeCoor": [
+            39.958998786597775,
+            116.44998929803855
+        ],
+        "audioScopeType": null,
+        "isMustVisit": 1,
+        "isAudition": 2,
+        "audioCoorBaidu": [
+            39.96469495838347,
+            116.45659211038952
+        ],
+        "audioCoorGaode": [
+            39.958998786597775,
+            116.44998929803855
+        ],
+        "audioScopeBaidu": null,
+        "audioScopeGaode": null,
+        "audioRadiu": 35,
+        "audioAreaBaidu": null,
+        "audioAreaGaode": null,
+        "audioRely": 0,
+        "viewType": "scenic",
+        "viewIcon": "https://www.1314zhilv.com/imgs/icon/mapview/travelwalkman/sst_market20220522.png",
+        "audio": null,
+        "insideImg": null,
+        "scenic": null,
+        "isRelatedInside": null,
+        "guideMarkerTypeStyle": {
+            "markerTypeId": 20,
+            "typeName": "1212111",
+            "sizePx": 20,
+            "sizePt": 10,
+            "sizeDp": 10,
+            "color": "#004181"
+        }
+    },
+    {
+        "markerId": "2312083275",
+        "markerName": "讲解类的1112",
+        "markerEnName": null,
+        "markerType": "sc",
+        "pictureUrl": "https://www.1314zhilv.com/group1/M01/25/34/cxw862Vy8N-AcCYxAAaOk6oKAog597.png",
+        "modelUrl": null,
+        "subModel": null,
+        "copyright": "图片版权来源22",
+        "picShowType": 1,
+        "intro": "景点简介比较长的时候的展示到底多长啊啊啊啊啊啊啊啊啊 啊啊啊啊啊 啊啊123323\n",
+        "description": "景点描述222",
+        "baiduCoor": [
+            39.96468543996847,
+            116.45711425362477
+        ],
+        "gaodeCoor": [
+            39.95899389437965,
+            116.45050986483908
+        ],
+        "audioScopeType": null,
+        "isMustVisit": 1,
+        "isAudition": 2,
+        "audioCoorBaidu": [
+            39.96468543996847,
+            116.45711425362477
+        ],
+        "audioCoorGaode": [
+            39.95899389437965,
+            116.45050986483908
+        ],
+        "audioScopeBaidu": null,
+        "audioScopeGaode": null,
+        "audioRadiu": 25,
+        "audioAreaBaidu": null,
+        "audioAreaGaode": null,
+        "audioRely": 0,
+        "viewType": "scenic",
+        "viewIcon": "https://www.1314zhilv.com/imgs/icon/mapview/travelwalkman/sst_market20220522.png",
+        "audio": {
+            "audioId": "J312189",
+            "audioName": "讲解类的1112",
+            "audioUrl": "https://www.1314zhilv.com/group1/M01/25/54/cxw862WBZbqAfnndAAqIWEl9-es402.mp3",
+            "isMustListen": null,
+            "audioImg": "https://www.1314zhilv.com/group1/M01/25/34/cxw862Vy8N-AcCYxAAaOk6oKAog597.png",
+            "copyright": "图片版权来源22",
+            "picShowType": 1,
+            "category": 0,
+            "belongScenicId": "0b3c669951284d6090e30f4bb2d9a45b",
+            "belongParentId": null,
+            "belongType": "0",
+            "duration": 98,
+            "markerType": null,
+            "type": null,
+            "baiduCoor": null,
+            "gaodeCoor": null,
+            "description": "景点简介比较长的时候的展示到底多长啊啊啊啊啊啊啊啊啊 啊啊啊啊啊 啊啊123323\n",
+            "position": null,
+            "relationGuideScenic": null,
+            "isAudition": null,
+            "audioIntro": [
+                "讲解词"
+            ]
+        },
+        "insideImg": null,
+        "scenic": null,
+        "isRelatedInside": null,
+        "guideMarkerTypeStyle": null
+    },
+    {
+        "markerId": "2312083276",
+        "markerName": "2132",
+        "markerEnName": null,
+        "markerType": "tag",
+        "pictureUrl": "https://www.1314zhilv.com/group1/M01/25/34/cxw862Vy8rGACN6fAAaOk6oKAog838.png",
+        "modelUrl": null,
+        "subModel": null,
+        "copyright": "213",
+        "picShowType": 1,
+        "intro": "213",
+        "description": "213",
+        "baiduCoor": [
+            39.96501754272694,
+            116.45688855120781
+        ],
+        "gaodeCoor": [
+            39.95932391418158,
+            116.45028450908143
+        ],
+        "audioScopeType": null,
+        "isMustVisit": 1,
+        "isAudition": 2,
+        "audioCoorBaidu": [
+            39.96501754272694,
+            116.45688855120781
+        ],
+        "audioCoorGaode": [
+            39.95932391418158,
+            116.45028450908143
+        ],
+        "audioScopeBaidu": null,
+        "audioScopeGaode": null,
+        "audioRadiu": 35,
+        "audioAreaBaidu": null,
+        "audioAreaGaode": null,
+        "audioRely": 0,
+        "viewType": "scenic",
+        "viewIcon": "https://www.1314zhilv.com/imgs/icon/mapview/travelwalkman/sst_market20220522.png",
+        "audio": null,
+        "insideImg": null,
+        "scenic": null,
+        "isRelatedInside": null,
+        "guideMarkerTypeStyle": {
+            "markerTypeId": 16,
+            "typeName": "测试_黑色1",
+            "sizePx": 10,
+            "sizePt": 10,
+            "sizeDp": 10,
+            "color": "#004181"
+        }
+    },
+    {
+        "markerId": "2312113283",
+        "markerName": "讲解类看看测试讲解类看看测试讲解结束讲解结束名称再长点名称再长点",
+        "markerEnName": null,
+        "markerType": "sc",
+        "pictureUrl": "https://www.1314zhilv.com/group1/M00/25/3A/cxw862V2xLKAHQBeAAaOk6oKAog458.png",
+        "modelUrl": null,
+        "subModel": null,
+        "copyright": "这是图片版权来源这是图片版权来源这是图片版权来源这是图片版权来源这是图片版权来源这是图片版权来源这是图片版权来源这是图片版权来源这是图片版权来源这是图片版权来源这是图片版权来源这是图片版权来源还没有结束吗？还没有结束吗？还没有结束吗？还没有结束吗？还没有结束吗？还没有结束吗？还没有结束吗？",
+        "picShowType": 1,
+        "intro": "1",
+        "description": "1",
+        "baiduCoor": [
+            39.96419573688047,
+            116.45592314419612
+        ],
+        "gaodeCoor": [
+            39.95849348048683,
+            116.44932297128318
+        ],
+        "audioScopeType": null,
+        "isMustVisit": 1,
+        "isAudition": 2,
+        "audioCoorBaidu": [
+            39.96419573688047,
+            116.45592314419612
+        ],
+        "audioCoorGaode": [
+            39.95849348048683,
+            116.44932297128318
+        ],
+        "audioScopeBaidu": null,
+        "audioScopeGaode": null,
+        "audioRadiu": 10,
+        "audioAreaBaidu": null,
+        "audioAreaGaode": null,
+        "audioRely": 0,
+        "viewType": "scenic",
+        "viewIcon": "https://www.1314zhilv.com/imgs/icon/mapview/travelwalkman/sst_market20220522.png",
+        "audio": {
+            "audioId": "J312199",
+            "audioName": "讲解类看看测试讲解类看看测试讲解结束讲解结束名称再长点名称再长点",
+            "audioUrl": "https://www.1314zhilv.com/group1/M01/25/53/cxw862WBSESAT5HpABFbwIe3P-s039.mp3",
+            "isMustListen": null,
+            "audioImg": "https://www.1314zhilv.com/group1/M00/25/3A/cxw862V2xLKAHQBeAAaOk6oKAog458.png",
+            "copyright": "这是图片版权来源这是图片版权来源这是图片版权来源这是图片版权来源这是图片版权来源这是图片版权来源这是图片版权来源这是图片版权来源这是图片版权来源这是图片版权来源这是图片版权来源这是图片版权来源还没有结束吗？还没有结束吗？还没有结束吗？还没有结束吗？还没有结束吗？还没有结束吗？还没有结束吗？",
+            "picShowType": 1,
+            "category": 0,
+            "belongScenicId": "0b3c669951284d6090e30f4bb2d9a45b",
+            "belongParentId": null,
+            "belongType": "0",
+            "duration": 56,
+            "markerType": null,
+            "type": null,
+            "baiduCoor": null,
+            "gaodeCoor": null,
+            "description": "1",
+            "position": null,
+            "relationGuideScenic": null,
+            "isAudition": null,
+            "audioIntro": [
+                "这是讲解类看看测试讲解类看看测试讲解结束讲解结束的文稿"
+            ]
+        },
+        "insideImg": null,
+        "scenic": null,
+        "isRelatedInside": null,
+        "guideMarkerTypeStyle": null
+    },
+    {
+        "markerId": "2312113289",
+        "markerName": "讲解类005",
+        "markerEnName": null,
+        "markerType": "sc",
+        "pictureUrl": "https://www.1314zhilv.com/group1/M01/25/3B/cxw862V2ziqAC9xuAAaOk6oKAog810.png",
+        "modelUrl": null,
+        "subModel": null,
+        "copyright": "1",
+        "picShowType": 1,
+        "intro": "1",
+        "description": "1",
+        "baiduCoor": [
+            39.96387298652416,
+            116.4566188903024
+        ],
+        "gaodeCoor": [
+            39.95817733560318,
+            116.45001680767997
+        ],
+        "audioScopeType": null,
+        "isMustVisit": 1,
+        "isAudition": 2,
+        "audioCoorBaidu": [
+            39.96387298652416,
+            116.4566188903024
+        ],
+        "audioCoorGaode": [
+            39.95817733560318,
+            116.45001680767997
+        ],
+        "audioScopeBaidu": null,
+        "audioScopeGaode": null,
+        "audioRadiu": 35,
+        "audioAreaBaidu": null,
+        "audioAreaGaode": null,
+        "audioRely": 0,
+        "viewType": "scenic",
+        "viewIcon": "https://www.1314zhilv.com/imgs/icon/mapview/travelwalkman/sst_market20220522.png",
+        "audio": {
+            "audioId": "J312191",
+            "audioName": "讲解类005",
+            "audioUrl": "https://www.1314zhilv.com/group1/M01/25/3B/cxw862V2z3CAQWOQABSwyJ34SMM854.mp3",
+            "isMustListen": null,
+            "audioImg": "https://www.1314zhilv.com/group1/M01/25/3B/cxw862V2ziqAC9xuAAaOk6oKAog810.png",
+            "copyright": "1",
+            "picShowType": 1,
+            "category": 0,
+            "belongScenicId": "0b3c669951284d6090e30f4bb2d9a45b",
+            "belongParentId": null,
+            "belongType": "0",
+            "duration": 193,
+            "markerType": null,
+            "type": null,
+            "baiduCoor": null,
+            "gaodeCoor": null,
+            "description": "1",
+            "position": null,
+            "relationGuideScenic": null,
+            "isAudition": null,
+            "audioIntro": [
+                "1"
+            ]
+        },
+        "insideImg": null,
+        "scenic": null,
+        "isRelatedInside": null,
+        "guideMarkerTypeStyle": null
+    },
+    {
+        "markerId": "2312113290",
+        "markerName": "讲解类景点006",
+        "markerEnName": null,
+        "markerType": "sc",
+        "pictureUrl": "https://www.1314zhilv.com/group1/M00/25/3B/cxw862V203mAUaYVAAaOk6oKAog387.png",
+        "modelUrl": null,
+        "subModel": null,
+        "copyright": "1",
+        "picShowType": 1,
+        "intro": "1",
+        "description": "1",
+        "baiduCoor": [
+            39.965181807120146,
+            116.45653875890495
+        ],
+        "gaodeCoor": [
+            39.959484984934356,
+            116.44993563026027
+        ],
+        "audioScopeType": null,
+        "isMustVisit": 1,
+        "isAudition": 2,
+        "audioCoorBaidu": [
+            39.965181807120146,
+            116.45653875890495
+        ],
+        "audioCoorGaode": [
+            39.959484984934356,
+            116.44993563026027
+        ],
+        "audioScopeBaidu": null,
+        "audioScopeGaode": null,
+        "audioRadiu": 35,
+        "audioAreaBaidu": null,
+        "audioAreaGaode": null,
+        "audioRely": 0,
+        "viewType": "scenic",
+        "viewIcon": "https://www.1314zhilv.com/imgs/icon/mapview/travelwalkman/sst_market20220522.png",
+        "audio": {
+            "audioId": "J312192",
+            "audioName": "讲解类景点006",
+            "audioUrl": "https://www.1314zhilv.com/group1/M01/25/3B/cxw862V205GAbckkABSwyJ34SMM105.mp3",
+            "isMustListen": null,
+            "audioImg": "https://www.1314zhilv.com/group1/M00/25/3B/cxw862V203mAUaYVAAaOk6oKAog387.png",
+            "copyright": "1",
+            "picShowType": 1,
+            "category": 0,
+            "belongScenicId": "0b3c669951284d6090e30f4bb2d9a45b",
+            "belongParentId": null,
+            "belongType": "0",
+            "duration": 193,
+            "markerType": null,
+            "type": null,
+            "baiduCoor": null,
+            "gaodeCoor": null,
+            "description": "1",
+            "position": null,
+            "relationGuideScenic": null,
+            "isAudition": null,
+            "audioIntro": [
+                "1"
+            ]
+        },
+        "insideImg": null,
+        "scenic": null,
+        "isRelatedInside": null,
+        "guideMarkerTypeStyle": null
+    },
+    {
+        "markerId": "2312113291",
+        "markerName": "讲解类景点007",
+        "markerEnName": null,
+        "markerType": "nsc",
+        "pictureUrl": "https://www.1314zhilv.com/group1/M01/25/3B/cxw862V21HuAUPTOAAaOk6oKAog641.png",
+        "modelUrl": null,
+        "subModel": null,
+        "copyright": "1",
+        "picShowType": 1,
+        "intro": "1",
+        "description": "1",
+        "baiduCoor": [
+            39.964539551932944,
+            116.45578933139024
+        ],
+        "gaodeCoor": [
+            39.9588358841955,
+            116.44918926252197
+        ],
+        "audioScopeType": null,
+        "isMustVisit": 1,
+        "isAudition": 2,
+        "audioCoorBaidu": [
+            39.964539551932944,
+            116.45578933139024
+        ],
+        "audioCoorGaode": [
+            39.9588358841955,
+            116.44918926252197
+        ],
+        "audioScopeBaidu": null,
+        "audioScopeGaode": null,
+        "audioRadiu": 35,
+        "audioAreaBaidu": null,
+        "audioAreaGaode": null,
+        "audioRely": 0,
+        "viewType": "scenic",
+        "viewIcon": "https://www.1314zhilv.com/imgs/icon/mapview/travelwalkman/sst_market20220522.png",
+        "audio": {
+            "audioId": "J312193",
+            "audioName": "讲解类景点007",
+            "audioUrl": "https://www.1314zhilv.com/group1/M00/25/3B/cxw862V21JKAT4OoABFbwIe3P-s917.mp3",
+            "isMustListen": null,
+            "audioImg": "https://www.1314zhilv.com/group1/M01/25/3B/cxw862V21HuAUPTOAAaOk6oKAog641.png",
+            "copyright": "1",
+            "picShowType": 1,
+            "category": 0,
+            "belongScenicId": "0b3c669951284d6090e30f4bb2d9a45b",
+            "belongParentId": null,
+            "belongType": "0",
+            "duration": 56,
+            "markerType": null,
+            "type": null,
+            "baiduCoor": null,
+            "gaodeCoor": null,
+            "description": "1",
+            "position": null,
+            "relationGuideScenic": null,
+            "isAudition": null,
+            "audioIntro": [
+                "1"
+            ]
+        },
+        "insideImg": "https://www.1314zhilv.com/group1/M00/20/D4/cxw862OjvASACutQAACDf6gsXt8615.jpg",
+        "scenic": null,
+        "isRelatedInside": 1,
+        "guideMarkerTypeStyle": null
+    },
+    {
+        "markerId": "2312113295",
+        "markerName": "1",
+        "markerEnName": null,
+        "markerType": "sc",
+        "pictureUrl": "",
+        "modelUrl": null,
+        "subModel": null,
+        "copyright": "",
+        "picShowType": 1,
+        "intro": null,
+        "description": "",
+        "baiduCoor": [
+            39.965032221222536,
+            116.45637040977853
+        ],
+        "gaodeCoor": [
+            39.95933390334116,
+            116.44976796004589
+        ],
+        "audioScopeType": null,
+        "isMustVisit": 1,
+        "isAudition": 2,
+        "audioCoorBaidu": [
+            39.965032221222536,
+            116.45637040977853
+        ],
+        "audioCoorGaode": [
+            39.95933390334116,
+            116.44976796004589
+        ],
+        "audioScopeBaidu": null,
+        "audioScopeGaode": null,
+        "audioRadiu": 35,
+        "audioAreaBaidu": null,
+        "audioAreaGaode": null,
+        "audioRely": 0,
+        "viewType": "scenic",
+        "viewIcon": "https://www.1314zhilv.com/imgs/icon/mapview/travelwalkman/sst_market20220522.png",
+        "audio": {
+            "audioId": "J312194",
+            "audioName": "1",
+            "audioUrl": "https://www.1314zhilv.com/group1/M00/25/3B/cxw862V21xSAG78CABFbwIe3P-s958.mp3",
+            "isMustListen": null,
+            "audioImg": null,
+            "copyright": null,
+            "picShowType": 1,
+            "category": 0,
+            "belongScenicId": "0b3c669951284d6090e30f4bb2d9a45b",
+            "belongParentId": null,
+            "belongType": "0",
+            "duration": 56,
+            "markerType": null,
+            "type": null,
+            "baiduCoor": null,
+            "gaodeCoor": null,
+            "description": "",
+            "position": null,
+            "relationGuideScenic": null,
+            "isAudition": null,
+            "audioIntro": null
+        },
+        "insideImg": null,
+        "scenic": null,
+        "isRelatedInside": null,
+        "guideMarkerTypeStyle": null
+    },
+    {
+        "markerId": "2312113298",
+        "markerName": "2",
+        "markerEnName": null,
+        "markerType": "tag",
+        "pictureUrl": "",
+        "modelUrl": null,
+        "subModel": null,
+        "copyright": "",
+        "picShowType": 1,
+        "intro": null,
+        "description": "",
+        "baiduCoor": [
+            39.965040584408236,
+            116.45475058409406
+        ],
+        "gaodeCoor": [
+            39.95932620585659,
+            116.44815363489381
+        ],
+        "audioScopeType": null,
+        "isMustVisit": 0,
+        "isAudition": 2,
+        "audioCoorBaidu": [
+            39.965040584408236,
+            116.45475058409406
+        ],
+        "audioCoorGaode": [
+            39.95932620585659,
+            116.44815363489381
+        ],
+        "audioScopeBaidu": null,
+        "audioScopeGaode": null,
+        "audioRadiu": 35,
+        "audioAreaBaidu": null,
+        "audioAreaGaode": null,
+        "audioRely": 0,
+        "viewType": "scenic",
+        "viewIcon": "https://www.1314zhilv.com/imgs/icon/mapview/travelwalkman/sst_market20220522.png",
+        "audio": {
+            "audioId": "J312195",
+            "audioName": "2",
+            "audioUrl": "https://www.1314zhilv.com/group1/M00/25/3B/cxw862V217aAH0IiABFbwIe3P-s895.mp3",
+            "isMustListen": null,
+            "audioImg": null,
+            "copyright": null,
+            "picShowType": 1,
+            "category": 0,
+            "belongScenicId": "0b3c669951284d6090e30f4bb2d9a45b",
+            "belongParentId": null,
+            "belongType": "0",
+            "duration": 56,
+            "markerType": null,
+            "type": null,
+            "baiduCoor": null,
+            "gaodeCoor": null,
+            "description": "",
+            "position": null,
+            "relationGuideScenic": null,
+            "isAudition": null,
+            "audioIntro": null
+        },
+        "insideImg": null,
+        "scenic": null,
+        "isRelatedInside": null,
+        "guideMarkerTypeStyle": {
+            "markerTypeId": 32,
+            "typeName": "4",
+            "sizePx": 20,
+            "sizePt": 10,
+            "sizeDp": 10,
+            "color": "#004181"
+        }
+    },
+    {
+        "markerId": "2312113299",
+        "markerName": "323",
+        "markerEnName": null,
+        "markerType": "tag",
+        "pictureUrl": "",
+        "modelUrl": null,
+        "subModel": null,
+        "copyright": "",
+        "picShowType": 1,
+        "intro": null,
+        "description": "",
+        "baiduCoor": [
+            39.96519265930117,
+            116.45494821130626
+        ],
+        "gaodeCoor": [
+            39.95948030053886,
+            116.4483504006176
+        ],
+        "audioScopeType": null,
+        "isMustVisit": 0,
+        "isAudition": 2,
+        "audioCoorBaidu": [
+            39.96519265930117,
+            116.45494821130626
+        ],
+        "audioCoorGaode": [
+            39.95948030053886,
+            116.4483504006176
+        ],
+        "audioScopeBaidu": null,
+        "audioScopeGaode": null,
+        "audioRadiu": 35,
+        "audioAreaBaidu": null,
+        "audioAreaGaode": null,
+        "audioRely": 0,
+        "viewType": "scenic",
+        "viewIcon": "https://www.1314zhilv.com/imgs/icon/mapview/travelwalkman/sst_market20220522.png",
+        "audio": null,
+        "insideImg": null,
+        "scenic": null,
+        "isRelatedInside": null,
+        "guideMarkerTypeStyle": {
+            "markerTypeId": 27,
+            "typeName": "颜色名称12211",
+            "sizePx": 20,
+            "sizePt": 10,
+            "sizeDp": 10,
+            "color": "#004181"
+        }
+    },
+    {
+        "markerId": "2312113300",
+        "markerName": "讲解类的008",
+        "markerEnName": null,
+        "markerType": "sc",
+        "pictureUrl": "https://www.1314zhilv.com/group1/M00/25/3C/cxw862V24Y-AXBQSAAaOk6oKAog378.png",
+        "modelUrl": null,
+        "subModel": null,
+        "copyright": "1",
+        "picShowType": 1,
+        "intro": "1",
+        "description": "1",
+        "baiduCoor": [
+            39.96452560098841,
+            116.45517278768375
+        ],
+        "gaodeCoor": [
+            39.958815785066214,
+            116.44857484343618
+        ],
+        "audioScopeType": null,
+        "isMustVisit": 1,
+        "isAudition": 2,
+        "audioCoorBaidu": [
+            39.96452560098841,
+            116.45517278768375
+        ],
+        "audioCoorGaode": [
+            39.958815785066214,
+            116.44857484343618
+        ],
+        "audioScopeBaidu": null,
+        "audioScopeGaode": null,
+        "audioRadiu": 35,
+        "audioAreaBaidu": null,
+        "audioAreaGaode": null,
+        "audioRely": 0,
+        "viewType": "scenic",
+        "viewIcon": "https://www.1314zhilv.com/imgs/icon/mapview/travelwalkman/sst_market20220522.png",
+        "audio": {
+            "audioId": "J312196",
+            "audioName": "讲解类的008",
+            "audioUrl": "https://www.1314zhilv.com/group1/M01/25/3C/cxw862V24Z-AQfIyABFbwIe3P-s089.mp3",
+            "isMustListen": null,
+            "audioImg": "https://www.1314zhilv.com/group1/M00/25/3C/cxw862V24Y-AXBQSAAaOk6oKAog378.png",
+            "copyright": "1",
+            "picShowType": 1,
+            "category": 0,
+            "belongScenicId": "0b3c669951284d6090e30f4bb2d9a45b",
+            "belongParentId": null,
+            "belongType": "0",
+            "duration": 56,
+            "markerType": null,
+            "type": null,
+            "baiduCoor": null,
+            "gaodeCoor": null,
+            "description": "1",
+            "position": null,
+            "relationGuideScenic": null,
+            "isAudition": null,
+            "audioIntro": [
+                "1"
+            ]
+        },
+        "insideImg": null,
+        "scenic": null,
+        "isRelatedInside": null,
+        "guideMarkerTypeStyle": null
+    },
+    {
+        "markerId": "2312113303",
+        "markerName": "讲解类009",
+        "markerEnName": null,
+        "markerType": "sc",
+        "pictureUrl": "https://www.1314zhilv.com/group1/M00/25/3C/cxw862V25BaAaN0jAAaOk6oKAog387.png",
+        "modelUrl": null,
+        "subModel": null,
+        "copyright": "1",
+        "picShowType": 1,
+        "intro": null,
+        "description": "1",
+        "baiduCoor": [
+            39.96500602188501,
+            116.45504702491236
+        ],
+        "gaodeCoor": [
+            39.959294750675944,
+            116.44844904797661
+        ],
+        "audioScopeType": null,
+        "isMustVisit": 0,
+        "isAudition": 2,
+        "audioCoorBaidu": [
+            39.96500602188501,
+            116.45504702491236
+        ],
+        "audioCoorGaode": [
+            39.959294750675944,
+            116.44844904797661
+        ],
+        "audioScopeBaidu": null,
+        "audioScopeGaode": null,
+        "audioRadiu": 35,
+        "audioAreaBaidu": null,
+        "audioAreaGaode": null,
+        "audioRely": 0,
+        "viewType": "scenic",
+        "viewIcon": "https://www.1314zhilv.com/imgs/icon/mapview/travelwalkman/sst_market20220522.png",
+        "audio": {
+            "audioId": "J312197",
+            "audioName": "讲解类009",
+            "audioUrl": "https://www.1314zhilv.com/group1/M01/25/3C/cxw862V25C6ATksjABFbwIe3P-s387.mp3",
+            "isMustListen": null,
+            "audioImg": "https://www.1314zhilv.com/group1/M00/25/3C/cxw862V25BaAaN0jAAaOk6oKAog387.png",
+            "copyright": "1",
+            "picShowType": 1,
+            "category": 0,
+            "belongScenicId": "0b3c669951284d6090e30f4bb2d9a45b",
+            "belongParentId": null,
+            "belongType": "0",
+            "duration": 56,
+            "markerType": null,
+            "type": null,
+            "baiduCoor": null,
+            "gaodeCoor": null,
+            "description": "1",
+            "position": null,
+            "relationGuideScenic": null,
+            "isAudition": null,
+            "audioIntro": [
+                "1"
+            ]
+        },
+        "insideImg": null,
+        "scenic": null,
+        "isRelatedInside": null,
+        "guideMarkerTypeStyle": null
+    },
+    {
+        "markerId": "2312193275",
+        "markerName": "小景点无图的时候123 - 关联子景区",
+        "markerEnName": null,
+        "markerType": "ssc",
+        "pictureUrl": "",
+        "modelUrl": null,
+        "subModel": null,
+        "copyright": "",
+        "picShowType": 1,
+        "intro": "景点简介1234zlx",
+        "description": "",
+        "baiduCoor": [
+            39.96425875292758,
+            116.45525360073911
+        ],
+        "gaodeCoor": [
+            39.958549851194334,
+            116.44865563791478
+        ],
+        "audioScopeType": null,
+        "isMustVisit": 1,
+        "isAudition": 2,
+        "audioCoorBaidu": [
+            39.96425875292758,
+            116.45525360073911
+        ],
+        "audioCoorGaode": [
+            39.958549851194334,
+            116.44865563791478
+        ],
+        "audioScopeBaidu": null,
+        "audioScopeGaode": null,
+        "audioRadiu": 35,
+        "audioAreaBaidu": null,
+        "audioAreaGaode": null,
+        "audioRely": 0,
+        "viewType": "scenic",
+        "viewIcon": "https://www.1314zhilv.com/imgs/icon/mapview/travelwalkman/sst_market20220522.png",
+        "audio": {
+            "audioId": "J312200",
+            "audioName": "小景点无图的时候123 - 关联子景区",
+            "audioUrl": "https://www.1314zhilv.com/group1/M01/25/53/cxw862WBTZmAVV99ABFbwIe3P-s889.mp3",
+            "isMustListen": null,
+            "audioImg": null,
+            "copyright": null,
+            "picShowType": 1,
+            "category": 0,
+            "belongScenicId": "0b3c669951284d6090e30f4bb2d9a45b",
+            "belongParentId": null,
+            "belongType": "0",
+            "duration": 56,
+            "markerType": null,
+            "type": null,
+            "baiduCoor": null,
+            "gaodeCoor": null,
+            "description": "景点简介1234zlx",
+            "position": null,
+            "relationGuideScenic": null,
+            "isAudition": null,
+            "audioIntro": [
+                "讲解词讲解词讲解词讲解词讲解词讲解词讲解词讲解词讲解词123"
+            ]
+        },
+        "insideImg": null,
+        "scenic": {
+            "scenicId": "c0ba1ab7e9104b288859389fe6d774ba",
+            "scenicName": "北京故宫博物院",
+            "imgUrl": "https://imagegg.oss-cn-beijing.aliyuncs.com/guideScenicList/c0ba1ab7e9104b288859389fe6d774ba.png?v=1686624367231",
+            "showType": 2,
+            "jumpGuideUrl": "https://www.1314zhilv.com/productionTest/IndexMap?title=北京故宫博物院&scenicId=c0ba1ab7e9104b288859389fe6d774ba",
+            "audioNum": 214
+        },
+        "isRelatedInside": null,
+        "guideMarkerTypeStyle": null
+    },
+    {
+        "markerId": "2312213275",
+        "markerName": "无景点图1212",
+        "markerEnName": null,
+        "markerType": "sc",
+        "pictureUrl": "",
+        "modelUrl": null,
+        "subModel": null,
+        "copyright": "",
+        "picShowType": 1,
+        "intro": "简介111",
+        "description": "",
+        "baiduCoor": [
+            39.96526900941247,
+            116.45700317163478
+        ],
+        "gaodeCoor": [
+            39.959576301431355,
+            116.45039853493658
+        ],
+        "audioScopeType": null,
+        "isMustVisit": 0,
+        "isAudition": 2,
+        "audioCoorBaidu": [
+            39.96526900941247,
+            116.45700317163478
+        ],
+        "audioCoorGaode": [
+            39.959576301431355,
+            116.45039853493658
+        ],
+        "audioScopeBaidu": null,
+        "audioScopeGaode": null,
+        "audioRadiu": 35,
+        "audioAreaBaidu": null,
+        "audioAreaGaode": null,
+        "audioRely": 0,
+        "viewType": "scenic",
+        "viewIcon": "https://www.1314zhilv.com/imgs/icon/mapview/travelwalkman/sst_market20220522.png",
+        "audio": {
+            "audioId": "J312202",
+            "audioName": "无景点图1212",
+            "audioUrl": "https://www.1314zhilv.com/group1/M01/25/58/cxw862WEHxWAJAmwABFbwIe3P-s634.mp3",
+            "isMustListen": null,
+            "audioImg": null,
+            "copyright": null,
+            "picShowType": 1,
+            "category": 0,
+            "belongScenicId": "0b3c669951284d6090e30f4bb2d9a45b",
+            "belongParentId": null,
+            "belongType": "0",
+            "duration": 56,
+            "markerType": null,
+            "type": null,
+            "baiduCoor": null,
+            "gaodeCoor": null,
+            "description": "简介111",
+            "position": null,
+            "relationGuideScenic": null,
+            "isAudition": null,
+            "audioIntro": null
+        },
+        "insideImg": null,
+        "scenic": null,
+        "isRelatedInside": null,
+        "guideMarkerTypeStyle": null
+    },
+    {
+        "markerId": "2312223282",
+        "markerName": "11标注类测试zlx12229",
+        "markerEnName": null,
+        "markerType": "sc",
+        "pictureUrl": "https://www.1314zhilv.com/group1/M00/25/5A/cxw862WFWWCABmp_AACVAVoccmE924.png",
+        "modelUrl": null,
+        "subModel": null,
+        "copyright": "19",
+        "picShowType": 1,
+        "intro": "19",
+        "description": "19",
+        "baiduCoor": [
+            39.96435077747716,
+            116.45658681530337
+        ],
+        "gaodeCoor": [
+            39.958654674268814,
+            116.44998436022264
+        ],
+        "audioScopeType": null,
+        "isMustVisit": 1,
+        "isAudition": 2,
+        "audioCoorBaidu": [
+            39.96435077747716,
+            116.45658681530337
+        ],
+        "audioCoorGaode": [
+            39.958654674268814,
+            116.44998436022264
+        ],
+        "audioScopeBaidu": null,
+        "audioScopeGaode": null,
+        "audioRadiu": 10,
+        "audioAreaBaidu": null,
+        "audioAreaGaode": null,
+        "audioRely": 0,
+        "viewType": "scenic",
+        "viewIcon": "https://www.1314zhilv.com/imgs/icon/mapview/travelwalkman/sst_market20220522.png",
+        "audio": {
+            "audioId": "J312204",
+            "audioName": "11标注类测试zlx12229",
+            "audioUrl": "https://www.1314zhilv.com/group1/M00/25/5A/cxw862WFWymAVXWgABSwyJ34SMM322.mp3",
+            "isMustListen": null,
+            "audioImg": "https://www.1314zhilv.com/group1/M00/25/5A/cxw862WFWWCABmp_AACVAVoccmE924.png",
+            "copyright": "19",
+            "picShowType": 1,
+            "category": 0,
+            "belongScenicId": "0b3c669951284d6090e30f4bb2d9a45b",
+            "belongParentId": null,
+            "belongType": "0",
+            "duration": 193,
+            "markerType": null,
+            "type": null,
+            "baiduCoor": null,
+            "gaodeCoor": null,
+            "description": "19",
+            "position": null,
+            "relationGuideScenic": null,
+            "isAudition": null,
+            "audioIntro": [
+                "19"
+            ]
+        },
+        "insideImg": null,
+        "scenic": null,
+        "isRelatedInside": null,
+        "guideMarkerTypeStyle": null
+    },
+    {
+        "markerId": "2312223283",
+        "markerName": "讲解类12121zlx",
+        "markerEnName": null,
+        "markerType": "sc",
+        "pictureUrl": "https://www.1314zhilv.com/group1/M01/25/5A/cxw862WFX2KAOhR0AAa75OCeD7s148.png",
+        "modelUrl": null,
+        "subModel": null,
+        "copyright": "1",
+        "picShowType": 1,
+        "intro": "1",
+        "description": "1",
+        "baiduCoor": [
+            39.964871622014776,
+            116.45705334504541
+        ],
+        "gaodeCoor": [
+            39.959179485796135,
+            116.45044895267624
+        ],
+        "audioScopeType": null,
+        "isMustVisit": 1,
+        "isAudition": 2,
+        "audioCoorBaidu": [
+            39.964871622014776,
+            116.45705334504541
+        ],
+        "audioCoorGaode": [
+            39.959179485796135,
+            116.45044895267624
+        ],
+        "audioScopeBaidu": null,
+        "audioScopeGaode": null,
+        "audioRadiu": 35,
+        "audioAreaBaidu": null,
+        "audioAreaGaode": null,
+        "audioRely": 0,
+        "viewType": "scenic",
+        "viewIcon": "https://www.1314zhilv.com/imgs/icon/mapview/travelwalkman/sst_market20220522.png",
+        "audio": {
+            "audioId": "J312205",
+            "audioName": "讲解类12121zlx",
+            "audioUrl": "https://www.1314zhilv.com/group1/M00/25/5A/cxw862WFX8yAaPmbABSwyJ34SMM199.mp3",
+            "isMustListen": null,
+            "audioImg": "https://www.1314zhilv.com/group1/M01/25/5A/cxw862WFX2KAOhR0AAa75OCeD7s148.png",
+            "copyright": "1",
+            "picShowType": 1,
+            "category": 0,
+            "belongScenicId": "0b3c669951284d6090e30f4bb2d9a45b",
+            "belongParentId": null,
+            "belongType": "0",
+            "duration": 193,
+            "markerType": null,
+            "type": null,
+            "baiduCoor": null,
+            "gaodeCoor": null,
+            "description": "1",
+            "position": null,
+            "relationGuideScenic": null,
+            "isAudition": null,
+            "audioIntro": [
+                "1"
+            ]
+        },
+        "insideImg": null,
+        "scenic": null,
+        "isRelatedInside": null,
+        "guideMarkerTypeStyle": null
+    },
+    {
+        "markerId": "2403203278",
+        "markerName": "讲解类无音频一一一一",
+        "markerEnName": null,
+        "markerType": "sc",
+        "pictureUrl": "",
+        "modelUrl": null,
+        "subModel": null,
+        "copyright": "",
+        "picShowType": 1,
+        "intro": null,
+        "description": "",
+        "baiduCoor": [
+            39.964992133547874,
+            116.45488197721139
+        ],
+        "gaodeCoor": [
+            39.95927915205036,
+            116.44828460241118
+        ],
+        "audioScopeType": null,
+        "isMustVisit": 0,
+        "isAudition": 2,
+        "audioCoorBaidu": [
+            39.964992133547874,
+            116.45488197721139
+        ],
+        "audioCoorGaode": [
+            39.95927915205036,
+            116.44828460241118
+        ],
+        "audioScopeBaidu": null,
+        "audioScopeGaode": null,
+        "audioRadiu": 35,
+        "audioAreaBaidu": null,
+        "audioAreaGaode": null,
+        "audioRely": 0,
+        "viewType": "scenic",
+        "viewIcon": "https://www.1314zhilv.com/imgs/icon/mapview/travelwalkman/sst_market20220522.png",
+        "audio": {
+            "audioId": "J312208",
+            "audioName": "讲解类无音频一一一一",
+            "audioUrl": "https://www.1314zhilv.com/group1/M00/26/3B/cxw862X6SC-ATirkABYbsGf8N0g633.mp3",
+            "isMustListen": null,
+            "audioImg": null,
+            "copyright": null,
+            "picShowType": 1,
+            "category": 0,
+            "belongScenicId": "0b3c669951284d6090e30f4bb2d9a45b",
+            "belongParentId": null,
+            "belongType": "0",
+            "duration": 189,
+            "markerType": null,
+            "type": null,
+            "baiduCoor": null,
+            "gaodeCoor": null,
+            "description": "",
+            "position": null,
+            "relationGuideScenic": null,
+            "isAudition": null,
+            "audioIntro": null
+        },
+        "insideImg": null,
+        "scenic": null,
+        "isRelatedInside": null,
+        "guideMarkerTypeStyle": null
+    },
+    {
+        "markerId": "2403203279",
+        "markerName": "默认上线的标注类讲解点",
+        "markerEnName": null,
+        "markerType": "sc",
+        "pictureUrl": "",
+        "modelUrl": null,
+        "subModel": null,
+        "copyright": "",
+        "picShowType": 1,
+        "intro": null,
+        "description": "",
+        "baiduCoor": [
+            39.96490347273896,
+            116.45531585980515
+        ],
+        "gaodeCoor": [
+            39.959194983624755,
+            116.44871704204614
+        ],
+        "audioScopeType": null,
+        "isMustVisit": 0,
+        "isAudition": 2,
+        "audioCoorBaidu": [
+            39.96490347273896,
+            116.45531585980515
+        ],
+        "audioCoorGaode": [
+            39.959194983624755,
+            116.44871704204614
+        ],
+        "audioScopeBaidu": null,
+        "audioScopeGaode": null,
+        "audioRadiu": 35,
+        "audioAreaBaidu": null,
+        "audioAreaGaode": null,
+        "audioRely": 0,
+        "viewType": "scenic",
+        "viewIcon": "https://www.1314zhilv.com/imgs/icon/mapview/travelwalkman/sst_market20220522.png",
+        "audio": {
+            "audioId": "J312209",
+            "audioName": "默认上线的标注类讲解点",
+            "audioUrl": "https://www.1314zhilv.com/group1/M01/26/3B/cxw862X6SM6AE-ktABYbsGf8N0g068.mp3",
+            "isMustListen": null,
+            "audioImg": null,
+            "copyright": null,
+            "picShowType": 1,
+            "category": 0,
+            "belongScenicId": "0b3c669951284d6090e30f4bb2d9a45b",
+            "belongParentId": null,
+            "belongType": "0",
+            "duration": 189,
+            "markerType": null,
+            "type": null,
+            "baiduCoor": null,
+            "gaodeCoor": null,
+            "description": "",
+            "position": null,
+            "relationGuideScenic": null,
+            "isAudition": null,
+            "audioIntro": null
+        },
+        "insideImg": null,
+        "scenic": null,
+        "isRelatedInside": null,
+        "guideMarkerTypeStyle": null
+    },
+    {
+        "markerId": "2403203280",
+        "markerName": "再添加一个标注类讲解点二二二二二",
+        "markerEnName": null,
+        "markerType": "tag",
+        "pictureUrl": "",
+        "modelUrl": null,
+        "subModel": null,
+        "copyright": "",
+        "picShowType": 1,
+        "intro": null,
+        "description": "",
+        "baiduCoor": [
+            39.96523104731705,
+            116.45558596906834
+        ],
+        "gaodeCoor": [
+            39.95952514923158,
+            116.44898589937625
+        ],
+        "audioScopeType": null,
+        "isMustVisit": 0,
+        "isAudition": 2,
+        "audioCoorBaidu": [
+            39.96523104731705,
+            116.45558596906834
+        ],
+        "audioCoorGaode": [
+            39.95952514923158,
+            116.44898589937625
+        ],
+        "audioScopeBaidu": null,
+        "audioScopeGaode": null,
+        "audioRadiu": 35,
+        "audioAreaBaidu": null,
+        "audioAreaGaode": null,
+        "audioRely": 0,
+        "viewType": "scenic",
+        "viewIcon": "https://www.1314zhilv.com/imgs/icon/mapview/travelwalkman/sst_market20220522.png",
+        "audio": null,
+        "insideImg": null,
+        "scenic": null,
+        "isRelatedInside": null,
+        "guideMarkerTypeStyle": {
+            "markerTypeId": 34,
+            "typeName": "标注分类_绿色",
+            "sizePx": 20,
+            "sizePt": 10,
+            "sizeDp": 10,
+            "color": "#00ff00"
+        }
+    }
+]

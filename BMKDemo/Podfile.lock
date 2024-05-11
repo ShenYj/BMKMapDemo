@@ -1,0 +1,143 @@
+PODS:
+  - BaiduMapKit (6.6.2):
+    - BaiduMapKit/Base (= 6.6.2)
+    - BaiduMapKit/Map (= 6.6.2)
+    - BaiduMapKit/Search (= 6.6.2)
+    - BaiduMapKit/Utils (= 6.6.2)
+  - BaiduMapKit/Base (6.6.2)
+  - BaiduMapKit/Map (6.6.2):
+    - BaiduMapKit/Base
+  - BaiduMapKit/Search (6.6.2):
+    - BaiduMapKit/Base
+  - BaiduMapKit/Utils (6.6.2):
+    - BaiduMapKit/Base
+  - BMKLocationKit-Swift (2.0.1)
+  - Hue (5.0.0)
+  - "NSObject+Rx (5.2.2)":
+    - RxSwift (~> 6.2)
+  - ObjectMapper (4.2.0)
+  - RxCocoa (6.7.0):
+    - RxRelay (= 6.7.0)
+    - RxSwift (= 6.7.0)
+  - RxGesture (4.0.4):
+    - RxCocoa (~> 6.0)
+    - RxSwift (~> 6.0)
+  - RxOptional (5.0.2):
+    - RxCocoa (~> 6.0)
+    - RxSwift (~> 6.0)
+  - RxRelay (6.7.0):
+    - RxSwift (= 6.7.0)
+  - RxSwift (6.7.0)
+  - RxSwiftExt (6.2.1):
+    - RxSwiftExt/Core (= 6.2.1)
+    - RxSwiftExt/RxCocoa (= 6.2.1)
+  - RxSwiftExt/Core (6.2.1):
+    - RxSwift (~> 6.0)
+  - RxSwiftExt/RxCocoa (6.2.1):
+    - RxCocoa (~> 6.0)
+    - RxSwiftExt/Core
+  - SnapKit (5.7.1)
+  - SwifterSwift/CoreAnimation (6.2.0)
+  - SwifterSwift/CoreGraphics (6.2.0)
+  - SwifterSwift/CoreLocation (6.2.0)
+  - SwifterSwift/Foundation (6.2.0)
+  - SwifterSwift/SwiftStdlib (6.2.0)
+  - SwifterSwift/UIKit (6.2.0)
+  - Then (3.0.0)
+
+DEPENDENCIES:
+  - BaiduMapKit (= 6.6.2)
+  - BMKLocationKit-Swift (= 2.0.1)
+  - Hue (~> 5.0.0)
+  - "NSObject+Rx (from `https://github.com/RxSwiftCommunity/NSObject-Rx.git`, tag `5.2.2`)"
+  - ObjectMapper (~> 4.2.0)
+  - RxCocoa (from `https://github.com/ReactiveX/RxSwift.git`, tag `6.7.0`)
+  - RxGesture (from `https://github.com/RxSwiftCommunity/RxGesture.git`, tag `4.0.4`)
+  - RxOptional (from `https://github.com/RxSwiftCommunity/RxOptional.git`, tag `v5.0.3`)
+  - RxRelay (from `https://github.com/ReactiveX/RxSwift.git`, tag `6.7.0`)
+  - RxSwift (from `https://github.com/ReactiveX/RxSwift.git`, tag `6.7.0`)
+  - RxSwiftExt (from `https://github.com/RxSwiftCommunity/RxSwiftExt.git`, tag `6.2.1`)
+  - SnapKit (~> 5.7.1)
+  - SwifterSwift/CoreAnimation (~> 6.2)
+  - SwifterSwift/CoreGraphics (~> 6.2)
+  - SwifterSwift/CoreLocation (~> 6.2)
+  - SwifterSwift/Foundation (~> 6.2)
+  - SwifterSwift/SwiftStdlib (~> 6.2)
+  - SwifterSwift/UIKit (~> 6.2)
+  - Then (~> 3.0.0)
+
+SPEC REPOS:
+  trunk:
+    - BaiduMapKit
+    - BMKLocationKit-Swift
+    - Hue
+    - ObjectMapper
+    - SnapKit
+    - SwifterSwift
+    - Then
+
+EXTERNAL SOURCES:
+  "NSObject+Rx":
+    :git: https://github.com/RxSwiftCommunity/NSObject-Rx.git
+    :tag: 5.2.2
+  RxCocoa:
+    :git: https://github.com/ReactiveX/RxSwift.git
+    :tag: 6.7.0
+  RxGesture:
+    :git: https://github.com/RxSwiftCommunity/RxGesture.git
+    :tag: 4.0.4
+  RxOptional:
+    :git: https://github.com/RxSwiftCommunity/RxOptional.git
+    :tag: v5.0.3
+  RxRelay:
+    :git: https://github.com/ReactiveX/RxSwift.git
+    :tag: 6.7.0
+  RxSwift:
+    :git: https://github.com/ReactiveX/RxSwift.git
+    :tag: 6.7.0
+  RxSwiftExt:
+    :git: https://github.com/RxSwiftCommunity/RxSwiftExt.git
+    :tag: 6.2.1
+
+CHECKOUT OPTIONS:
+  "NSObject+Rx":
+    :git: https://github.com/RxSwiftCommunity/NSObject-Rx.git
+    :tag: 5.2.2
+  RxCocoa:
+    :git: https://github.com/ReactiveX/RxSwift.git
+    :tag: 6.7.0
+  RxGesture:
+    :git: https://github.com/RxSwiftCommunity/RxGesture.git
+    :tag: 4.0.4
+  RxOptional:
+    :git: https://github.com/RxSwiftCommunity/RxOptional.git
+    :tag: v5.0.3
+  RxRelay:
+    :git: https://github.com/ReactiveX/RxSwift.git
+    :tag: 6.7.0
+  RxSwift:
+    :git: https://github.com/ReactiveX/RxSwift.git
+    :tag: 6.7.0
+  RxSwiftExt:
+    :git: https://github.com/RxSwiftCommunity/RxSwiftExt.git
+    :tag: 6.2.1
+
+SPEC CHECKSUMS:
+  BaiduMapKit: 4d550ad25eca16aa49586c736456984125b92d8a
+  BMKLocationKit-Swift: c4673b44fdda1c9f7bacf9026708fc08370d9ffc
+  Hue: c129cb67be7d093a82bbbc30ce8a96757bf6f37a
+  "NSObject+Rx": 61cf1f7306a73dcef8b36649198af0813ec18dfd
+  ObjectMapper: 1eb41f610210777375fa806bf161dc39fb832b81
+  RxCocoa: fb0aefb9e7229c8ab057acde714136d19117f102
+  RxGesture: f3efb47ed2d26a8082f7b660d4a59970e275a7f8
+  RxOptional: 3664964c96b69dd20c9cf78bdfe546615e26eca8
+  RxRelay: 5d39f4d8da150ad47a71b9ce11915e3eae2a8f4d
+  RxSwift: 6ee35684dc3f7a63938758f4b7708199517dfa97
+  RxSwiftExt: 43aaacb6a4d3c69c55e9d1cf4f79920043d13583
+  SnapKit: d612e99e678a2d3b95bf60b0705ed0a35c03484a
+  SwifterSwift: dd00873fb09cde19da88bdb2878f9fe70fe27b0f
+  Then: 844265ae87834bbe1147d91d5d41a404da2ec27d
+
+PODFILE CHECKSUM: 2becd73fc8fda327143e389e55ce3c91d1d65d8a
+
+COCOAPODS: 1.15.2

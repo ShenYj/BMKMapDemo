@@ -1,0 +1,14 @@
+//
+//  Product.xcconfig
+//  BMKDemo
+//
+//  Created by EZen on 2024/05/10.
+//
+
+// Configuration settings file format documentation can be found at:
+// https://help.apple.com/xcode/#/dev745c5c974
+#include "../../Pods/Target Support Files/Pods-BMKDemo/Pods-BMKDemo.release.xcconfig"
+#include "Config.xcconfig"
+
+/// 应用名称
+PRODUCT_BUNDLE_NAME = $(inherited)

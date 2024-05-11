@@ -1,0 +1,28 @@
+//
+//  Config.xcconfig
+//  BMKDemo
+//
+//  Created by EZen on 2024/05/10.
+//
+
+// Configuration settings file format documentation can be found at:
+// https://help.apple.com/xcode/#/dev745c5c974
+
+/// Bundle ID
+PRODUCT_BUNDLE_IDENTIFIER = cn.shenyj.badidu.map.overlay.debug
+/// 应用名称
+PRODUCT_BUNDLE_NAME = Overlay调试
+/// 启动页
+LAUNCH_SCREEN_STORYBOARD_NAME = LaunchScreen
+
+/// 应用版本号
+APP_VERSION = 1.0.0
+
+//INFOPLIST_KEY_CFBundleIdentifier = $PRODUCT_BUNDLE_IDENTIFIER
+INFOPLIST_KEY_CFBundleDisplayName = $PRODUCT_BUNDLE_NAME
+INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = 路线规划和导航时需要用到您的定位信息
+INFOPLIST_KEY_NSLocationAlwaysUsageDescription = 路线规划和导航时需要用到您的定位信息
+INFOPLIST_KEY_NSLocationUsageDescription = 路线规划和导航时需要用到您的定位信息
+INFOPLIST_KEY_NSUserTrackingUsageDescription = 该标识符将用于向您投放个性化广告
+
+ENABLE_USER_SCRIPT_SANDBOXING = NO

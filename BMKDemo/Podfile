@@ -1,0 +1,56 @@
+# Uncomment the next line to define a global platform for your project
+source 'https://cdn.cocoapods.org/'
+
+platform :ios, '12.4'
+
+inhibit_all_warnings!
+install! 'cocoapods',
+  :warn_for_unused_master_specs_repo => false
+  
+def libs_rx_swift
+  # Core & Derived library
+  pod 'RxSwift', :git => 'https://github.com/ReactiveX/RxSwift.git', :tag => '6.7.0'
+  pod 'RxCocoa', :git => 'https://github.com/ReactiveX/RxSwift.git', :tag => '6.7.0'
+  pod 'RxRelay', :git => 'https://github.com/ReactiveX/RxSwift.git', :tag => '6.7.0'
+  pod 'RxGesture', :git => 'https://github.com/RxSwiftCommunity/RxGesture.git', :tag => '4.0.4'
+  pod 'RxSwiftExt', :git => 'https://github.com/RxSwiftCommunity/RxSwiftExt.git', :tag => '6.2.1'
+  pod 'RxOptional', :git => 'https://github.com/RxSwiftCommunity/RxOptional.git', :tag => 'v5.0.3'
+  pod 'NSObject+Rx', :git => 'https://github.com/RxSwiftCommunity/NSObject-Rx.git', :tag => '5.2.2'
+end
+
+def libs_UI
+  pod 'SnapKit', '~> 5.7.1'
+  pod 'Then', '~> 3.0.0'
+  pod 'Hue', '~> 5.0.0'
+  pod 'SwifterSwift', '~> 6.2', :subspecs => ['SwiftStdlib', 'Foundation', 'UIKit', 'CoreLocation', 'CoreAnimation', 'CoreGraphics']
+end
+
+def libs_baidumap
+  pod 'BMKLocationKit-Swift', '= 2.0.1'
+  pod 'BaiduMapKit', '= 6.6.2'
+end
+
+target 'BMKDemo' do
+  # Comment the next line if you don't want to use dynamic frameworks
+  use_frameworks! :linkage => :dynamic
+  
+  # Pods for Demo
+  libs_rx_swift
+  libs_baidumap
+  libs_UI
+  pod 'ObjectMapper', '~> 4.2.0'
+end
+
+
+post_install do |installer|
+  
+  installer.pods_project.targets.each do |target|
+    target.build_configurations.each do |configuration|
+      configuration.build_settings['SWIFT_VERSION'] = "5.9"
+      configuration.build_settings['ENABLE_BITCODE'] = 'NO'
+      if ( configuration.build_settings['IPHONEOS_DEPLOYMENT_TARGET'].to_f < 12.4 )
+        configuration.build_settings['IPHONEOS_DEPLOYMENT_TARGET'] = '12.4'
+      end
+    end
+  end
+end
