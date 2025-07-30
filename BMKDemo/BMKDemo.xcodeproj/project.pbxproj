@@ -9,6 +9,7 @@
 /* Begin PBXBuildFile section */
 		11B364817D07B4AA1B49A28B /* Pods_BMKDemo.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = ABE616877F373C276DA5F4AC /* Pods_BMKDemo.framework */; };
 		F75196012BEF07E600D357B6 /* 国门大厦.gpx in Resources */ = {isa = PBXBuildFile; fileRef = F75196002BEF07E600D357B6 /* 国门大厦.gpx */; };
+		F771490B2BF1B8AE007577A4 /* CustomOverlay.swift in Sources */ = {isa = PBXBuildFile; fileRef = F771490A2BF1B8AE007577A4 /* CustomOverlay.swift */; };
 		F7BE91D82BEE1C9100D103F0 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7BE91D72BEE1C9100D103F0 /* AppDelegate.swift */; };
 		F7BE91DC2BEE1C9100D103F0 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7BE91DB2BEE1C9100D103F0 /* ViewController.swift */; };
 		F7BE91E12BEE1C9300D103F0 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F7BE91E02BEE1C9300D103F0 /* Assets.xcassets */; };
@@ -22,6 +23,7 @@
 		ABE616877F373C276DA5F4AC /* Pods_BMKDemo.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_BMKDemo.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		BC9676B884EBD452D1358CDA /* Pods-BMKDemo.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-BMKDemo.release.xcconfig"; path = "Target Support Files/Pods-BMKDemo/Pods-BMKDemo.release.xcconfig"; sourceTree = "<group>"; };
 		F75196002BEF07E600D357B6 /* 国门大厦.gpx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.xml; path = "国门大厦.gpx"; sourceTree = "<group>"; };
+		F771490A2BF1B8AE007577A4 /* CustomOverlay.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CustomOverlay.swift; sourceTree = "<group>"; };
 		F7BE91D42BEE1C9100D103F0 /* BMKDemo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BMKDemo.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		F7BE91D72BEE1C9100D103F0 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		F7BE91DB2BEE1C9100D103F0 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
@@ -89,6 +91,7 @@
 				F7BE91EC2BEE266100D103F0 /* Configurations */,
 				F7BE91D72BEE1C9100D103F0 /* AppDelegate.swift */,
 				F7BE91DB2BEE1C9100D103F0 /* ViewController.swift */,
+				F771490A2BF1B8AE007577A4 /* CustomOverlay.swift */,
 				F7EA2C502BEF128C00BE452A /* ScenicSpot.swift */,
 				F75196002BEF07E600D357B6 /* 国门大厦.gpx */,
 				F7EA2C4E2BEF0E8700BE452A /* markers.json */,
@@ -190,9 +193,13 @@
 			inputFileListPaths = (
 				"${PODS_ROOT}/Target Support Files/Pods-BMKDemo/Pods-BMKDemo-resources-${CONFIGURATION}-input-files.xcfilelist",
 			);
+			inputPaths = (
+			);
 			name = "[CP] Copy Pods Resources";
 			outputFileListPaths = (
 				"${PODS_ROOT}/Target Support Files/Pods-BMKDemo/Pods-BMKDemo-resources-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
@@ -229,9 +236,13 @@
 			inputFileListPaths = (
 				"${PODS_ROOT}/Target Support Files/Pods-BMKDemo/Pods-BMKDemo-frameworks-${CONFIGURATION}-input-files.xcfilelist",
 			);
+			inputPaths = (
+			);
 			name = "[CP] Embed Pods Frameworks";
 			outputFileListPaths = (
 				"${PODS_ROOT}/Target Support Files/Pods-BMKDemo/Pods-BMKDemo-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
@@ -248,6 +259,7 @@
 				F7BE91DC2BEE1C9100D103F0 /* ViewController.swift in Sources */,
 				F7BE91D82BEE1C9100D103F0 /* AppDelegate.swift in Sources */,
 				F7EA2C512BEF128C00BE452A /* ScenicSpot.swift in Sources */,
+				F771490B2BF1B8AE007577A4 /* CustomOverlay.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -407,7 +419,7 @@
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = "";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
-				IPHONEOS_DEPLOYMENT_TARGET = 12.4;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -416,6 +428,10 @@
 				PRODUCT_BUNDLE_IDENTIFIER = cn.shenyj.badidu.map.overlay.debug;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE_SPECIFIER = "";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_OBJC_BRIDGING_HEADER = "BMKDemo/BMKDemo-Bridging-Header.h";
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
@@ -446,7 +462,7 @@
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = "";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
-				IPHONEOS_DEPLOYMENT_TARGET = 12.4;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -454,6 +470,10 @@
 				MARKETING_VERSION = 1.0;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE_SPECIFIER = "";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_OBJC_BRIDGING_HEADER = "BMKDemo/BMKDemo-Bridging-Header.h";
 				SWIFT_VERSION = 5.0;

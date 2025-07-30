@@ -12,6 +12,7 @@ PODS:
   - BaiduMapKit/Utils (6.6.2):
     - BaiduMapKit/Base
   - BMKLocationKit-Swift (2.0.1)
+  - Dollar (9.0.0)
   - Hue (5.0.0)
   - "NSObject+Rx (5.2.2)":
     - RxSwift (~> 6.2)
@@ -48,6 +49,7 @@ PODS:
 DEPENDENCIES:
   - BaiduMapKit (= 6.6.2)
   - BMKLocationKit-Swift (= 2.0.1)
+  - Dollar (~> 9.0.0)
   - Hue (~> 5.0.0)
   - "NSObject+Rx (from `https://github.com/RxSwiftCommunity/NSObject-Rx.git`, tag `5.2.2`)"
   - ObjectMapper (~> 4.2.0)
@@ -70,6 +72,7 @@ SPEC REPOS:
   trunk:
     - BaiduMapKit
     - BMKLocationKit-Swift
+    - Dollar
     - Hue
     - ObjectMapper
     - SnapKit
@@ -125,6 +128,7 @@ CHECKOUT OPTIONS:
 SPEC CHECKSUMS:
   BaiduMapKit: 4d550ad25eca16aa49586c736456984125b92d8a
   BMKLocationKit-Swift: c4673b44fdda1c9f7bacf9026708fc08370d9ffc
+  Dollar: 2fc9bdeeb2d3ae1f251461803240d5c93829ee0c
   Hue: c129cb67be7d093a82bbbc30ce8a96757bf6f37a
   "NSObject+Rx": 61cf1f7306a73dcef8b36649198af0813ec18dfd
   ObjectMapper: 1eb41f610210777375fa806bf161dc39fb832b81
@@ -138,6 +142,6 @@ SPEC CHECKSUMS:
   SwifterSwift: dd00873fb09cde19da88bdb2878f9fe70fe27b0f
   Then: 844265ae87834bbe1147d91d5d41a404da2ec27d
 
-PODFILE CHECKSUM: 2becd73fc8fda327143e389e55ce3c91d1d65d8a
+PODFILE CHECKSUM: 5536e038b037af578f01ab27fe2f58077e4a85c3
 
 COCOAPODS: 1.15.2

@@ -38,6 +38,7 @@ target 'BMKDemo' do
   libs_rx_swift
   libs_baidumap
   libs_UI
+  pod 'Dollar', '~> 9.0.0'
   pod 'ObjectMapper', '~> 4.2.0'
 end
 

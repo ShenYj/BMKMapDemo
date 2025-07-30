@@ -9,13 +9,23 @@ import Hue
 import Then
 import UIKit
 import OSLog
+import Dollar
+import RxSwift
 import RxOptional
 import RxSwiftExt
+import NSObject_Rx
 import ObjectMapper
 import SwifterSwift
 import BaiduMapAPI_Map
 
 class ViewController: UIViewController {
+    
+    private var autoAutoPlayingScenicSpot: ScenicSpot?
+    private var autoTourNearestScenicSpots: [ScenicSpot] = []
+    private var autoTourNearestCircleOverlayViews: [BMKCircleView] = []
+    private var autoTourNearestPolygonOverlayViews: [BMKPolygonView] = []
+    
+    private var overlays: [BMKOverlay] = []
     
     private var bdLocationManager: BMKLocationManager?
     
@@ -27,7 +37,7 @@ class ViewController: UIViewController {
         //$0.showMapPoi = false
         $0.delegate = self
         $0.supportBackgroundDraw = true
-        //$0.switchLayerOrder(kBMKLayerSDKOverlay, otherLayer: kBMKLayerNewSDKDefaultOverlay)
+        $0.switchLayerOrder(kBMKLayerSDKOverlay, otherLayer: kBMKLayerNewSDKDefaultOverlay)
     }
 
     override func viewDidLoad() {
@@ -63,7 +73,7 @@ extension ViewController {
         BMKMapView.setBaiduMapSDKMetalEnable(false)
 #endif
         /// 使用旧版本的 Overlay 绘制逻辑, 观察是佛还有自动导览刷新圈 crash 的情况
-        BMKMapView.setBaiduMapSDKOverlayNewVersionEnable(false)
+        //BMKMapView.setBaiduMapSDKOverlayNewVersionEnable(false)
         
         view.backgroundColor = .white
         view.addSubview(mapView)
@@ -104,17 +114,86 @@ extension ViewController {
                 var coords = scenicSpot.audioAreaBaidu
                 
                 let overlay: BMKOverlay? = switch scenicSpot.bdDrawPolygons {
-                case true:  if let polygon = BMKPolygon(coordinates: &coords, count: UInt(coords.count)) { polygon } else { nil }
-                case false: if let audioCoor = scenicSpot.audioCoorBaidu, let audioRadiu = scenicSpot.audioRadiu { BMKCircle(center: audioCoor, radius: audioRadiu) } else { nil }
+                case true: if let polygon = BDPolygonOverlay(coordinates: &coords, count: UInt(coords.count)) { polygon } else { nil }
+                case false:if let audioCoor = scenicSpot.audioCoorBaidu, let audioRadiu = scenicSpot.audioRadiu { BDCircleOverlay(center: audioCoor, radius: audioRadiu) } else { nil }
                 }
                 
+                switch overlay {
+                case let circle as BDCircleOverlay:     circle.scenicSpot = scenicSpot
+                case let polygon as BDPolygonOverlay:   polygon.scenicSpot = scenicSpot
+                default:                                break
+                }
                 if let overlay { overlays.append(overlay) }
             }
             
             if overlays.isNotEmpty {
-                mapView.addOverlays(overlays)
+                /// 开启定时任务轮训随机展示三个Overlay
+                self.overlays = overlays
+                self._timer()
             }
         }
+    }
+    
+    private func _timer() {
+        
+        RxSwift.Observable<Int>.interval(.milliseconds(300), scheduler: MainScheduler.instance)
+            .withUnretained(self)
+            .subscribe(with: self, onNext: { owner, _ in
+                owner._auto()
+            })
+            .disposed(by: rx.disposeBag)
+    }
+    
+    private func _auto() {
+        
+        let randomOverlays = Array(overlays.shuffled().prefix(3))
+        let randomScenicSpots = _convertTo(ScenicSpots: randomOverlays)
+        autoAutoPlayingScenicSpot = randomScenicSpots.randomElement()
+        
+        let randomMarkerNames = randomScenicSpots.compactMap{ $0.markerName }.joined(separator: "、")
+        os_log(.info, "随机小景点: %@", randomMarkerNames)
+        
+        if let showingOverlays = mapView.overlays {
+            
+            let showingScenicSpots = _convertTo(ScenicSpots: showingOverlays)
+            
+            if Dollar.xor(showingScenicSpots, randomScenicSpots).isEmpty == true {
+                /// 没有改变
+                
+                return
+            }
+            
+            /// 发生改变
+            mapView.removeOverlays(showingOverlays)
+            mapView.addOverlays(randomOverlays)
+            
+            return
+        }
+        
+        /// 第一次添加
+        randomOverlays.forEach { overlay in
+            switch overlay {
+            case let circle as BDCircleOverlay:     if let showingScenicSpost = circle.scenicSpot { autoTourNearestScenicSpots.append(showingScenicSpost) }
+            case let polygon as BDPolygonOverlay:   if let showingScenicSpost = polygon.scenicSpot { autoTourNearestScenicSpots.append(showingScenicSpost) }
+            default:                                break
+            }
+        }
+        
+        mapView.addOverlays(randomOverlays)
+    }
+    
+    private func _convertTo(ScenicSpots overlays: [BMKOverlay]) -> [ScenicSpot] {
+        
+        var scenicSpots: [ScenicSpot] = []
+        overlays.forEach { overlay in
+            
+            switch overlay {
+            case let circle as BDCircleOverlay:     if let scenicSpost = circle.scenicSpot { scenicSpots.append(scenicSpost) }
+            case let polygon as BDPolygonOverlay:   if let scenicSpost = polygon.scenicSpot { scenicSpots.append(scenicSpost) }
+            default:                                break
+            }
+        }
+        return scenicSpots
     }
 }
 
@@ -146,18 +225,30 @@ extension ViewController: BMKMapViewDelegate {
         
         switch overlay {
             /// 矩形
-        case let overlay as BMKPolygon:
+        case let overlay as BDPolygonOverlay:
             guard let polygonView = BMKPolygonView(polygon: overlay) else { return nil }
             polygonView.lineWidth = 1
-            polygonView.fillColor = .systemYellow.alpha(0.2)
-            polygonView.strokeColor = .systemYellow.alpha(0.5)
+            if let autoAutoPlayingScenicSpot, autoAutoPlayingScenicSpot == overlay.scenicSpot {
+                polygonView.fillColor = .systemYellow.alpha(0.2)
+                polygonView.strokeColor = .systemYellow.alpha(0.5)
+            }
+            else {
+                polygonView.fillColor = .systemGray.alpha(0.2)
+                polygonView.strokeColor = .systemGray.alpha(0.5)
+            }
             return polygonView
             /// 圆形
-        case let overlay as BMKCircle:
+        case let overlay as BDCircleOverlay:
             guard let circleView: BMKCircleView = BMKCircleView(circle: overlay) else { return nil }
             circleView.lineWidth = 1
-            circleView.fillColor = .systemYellow.alpha(0.2)
-            circleView.strokeColor = .systemYellow.alpha(0.5)
+            if let autoAutoPlayingScenicSpot, autoAutoPlayingScenicSpot == overlay.scenicSpot {
+                circleView.fillColor = .systemYellow.alpha(0.2)
+                circleView.strokeColor = .systemYellow.alpha(0.5)
+            }
+            else {
+                circleView.fillColor = .systemGray.alpha(0.2)
+                circleView.strokeColor = .systemGray.alpha(0.5)
+            }
             return circleView
         default:
             return nil
