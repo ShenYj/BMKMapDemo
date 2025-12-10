@@ -11,5 +11,6 @@
 #import <BaiduMapAPI_Map/BMKMapComponent.h>         // 引入地图功能所有的头文件
 #import <BaiduMapAPI_Search/BMKSearchComponent.h>   // 引入检索功能所有的头文件
 #import <BaiduMapAPI_Utils/BMKUtilsComponent.h>     // 引入计算工具所有的头文件
+#import <BNaviService.h>
 
 #endif // __OBJC__

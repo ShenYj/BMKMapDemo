@@ -1,7 +1,7 @@
 # Uncomment the next line to define a global platform for your project
 source 'https://cdn.cocoapods.org/'
 
-platform :ios, '12.4'
+platform :ios, '15.0'
 
 inhibit_all_warnings!
 install! 'cocoapods',
@@ -27,7 +27,10 @@ end
 
 def libs_baidumap
   pod 'BMKLocationKit-Swift', '= 2.0.1'
-  pod 'BaiduMapKit', '= 6.6.2'
+
+  #pod 'BaiduMapKit', '= 6.6.5'
+  pod 'BaiduNaviKit-All', '= 6.6.2', :subspecs => ['Base', 'Map', 'Search', 'Utils', 'Navi', 'TTS', 'Bus', 'WalkNavi']
+  
 end
 
 target 'BMKDemo' do
@@ -49,8 +52,8 @@ post_install do |installer|
     target.build_configurations.each do |configuration|
       configuration.build_settings['SWIFT_VERSION'] = "5.9"
       configuration.build_settings['ENABLE_BITCODE'] = 'NO'
-      if ( configuration.build_settings['IPHONEOS_DEPLOYMENT_TARGET'].to_f < 12.4 )
-        configuration.build_settings['IPHONEOS_DEPLOYMENT_TARGET'] = '12.4'
+      if ( configuration.build_settings['IPHONEOS_DEPLOYMENT_TARGET'].to_f < 15.0 )
+        configuration.build_settings['IPHONEOS_DEPLOYMENT_TARGET'] = '15.0'
       end
     end
   end
